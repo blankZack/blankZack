@@ -19,6 +19,5 @@
 ## 目前本github账号的公开项目与贡献
 
 - **视频工具箱** · 直接在本地浏览器里预览视频，支持按帧区间和间隔导图，也能按时间剪片段。[查看项目](https://github.com/blankZack/-)
-- **DeerFlow 中文文档** · 修了本地运行目录的路径说明，方便照着中文文档找运行数据。[查看 Pull Request #8961](https://github.com/bytedance/deer-flow/pull/8961)
 
 其余百余个项目还在从我的其他论坛上整理下来，后面弄完会陆续放上来并公开。
